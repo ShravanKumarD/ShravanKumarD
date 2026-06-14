@@ -1,80 +1,109 @@
-<h1 align="center">Hi, I'm Shravan Kumar Doure 👋</h1>h1>
-<h3 align="center">Senior Software Engineer · Full-Stack Developer · AI Enthusiast</h3>h3>
+# Hi, I'm Shravan Kumar Doure 👋
 
-<p align="center">
-  <a href="https://github.com/ShravanKumarD">
-      <img src="https://komarev.com/ghpvc/?username=ShravanKumarD&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  </a>a>
-</p>p>
+### Senior Software Engineer · Full-Stack & Fintech
+
+![Profile Views](https://komarev.com/ghpvc/?username=ShravanKumarD&label=Profile%20views&color=0e75b6&style=flat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/shravan-kumar-doure-a8525b22b)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shravankumardoure@gmail.com)
 
 ---
 
-## 🚀 About Me
+## 🧑‍💻 About Me
 
-I'm a **Senior Software Engineer** based in **Hyderabad, India**, currently working at **LOANSRIDE** as a Software Developer. I'm passionate about building scalable full-stack applications, AI-powered tools, and developer utilities that solve real-world problems.
+Senior Software Engineer with **4+ years** building secure, scalable full-stack applications across **Fintech, NBFC, and SEBI-regulated KYC systems**. Currently at **KFin Technologies Ltd. (KFIN KRA)**, contributing to Q1 FY26 launch readiness.
 
-- 🔭 Currently building **Shraylon** — a marketing site for a senior software studio specializing in AI-powered web & mobile apps
-- - 🧠 Working on **IDEforPrep** — an IDE designed for coding interview & DSA preparation
-  - - 📱 Building **UniversalCopyApplication** — an offline-first Android utility using accessibility services
-    - - 💼 Open to collaborating on full-stack, AI, and mobile projects
-      - - 📫 Reach me at: **ShravanKumarD** on GitHub
-       
-        - ---
+Strong backend focus in **Node.js** with React and React Native frontends, deployed on AWS-native infrastructure. Specializes in **JWE/HMAC encryption**, session hardening, automated SFTP workflows, and KYC integrations including DigiLocker, eAadhaar, CKYCR, and KRA-based onboarding flows.
 
-        ## 🛠️ Tech Stack
+- 🏢 **Current:** Senior Software Engineer @ **KFin Technologies Limited** (Dec 2024 – Present)
+- 📍 **Location:** Hyderabad, India
+- 📧 **Email:** shravankumardoure@gmail.com
+- 🎓 **B.Tech CSE** – Indur Institute of Engineering and Technology, Siddipet (2017–2021)
 
-        ### Languages & Frameworks
-        ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-        ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-        ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-        ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-        ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-        ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-        ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+---
 
-        ### Databases & Tools
-        ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-        ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-        ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-        ![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=white)
-        ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-        ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+## 🛠️ Tech Stack
 
-        ---
+**Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-        ## 📌 Featured Projects
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-        | Project | Description | Tech |
-        |--------|-------------|------|
-        | [**Shraylon**](https://github.com/ShravanKumarD/Shraylon) | Marketing site for a senior software studio building AI-powered apps | Next.js, TypeScript, Tailwind, Framer Motion |
-        | [**IDEforPrep**](https://github.com/ShravanKumarD/IDEforPrep) | IDE for coding interview & DSA preparation | TypeScript |
-        | [**UniversalCopyApplication**](https://github.com/ShravanKumarD/UniversalCopyApplication) | Copy text from any Android app via accessibility services | Java |
-        | [**AI Assistant**](https://github.com/ShravanKumarD/AI-Assistant) | ChatGPT clone with voice & text input | JavaScript |
-        | [**Portfolio**](https://github.com/ShravanKumarD/ShravanKumarDoure) | Personal portfolio website | JavaScript |
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 
-        ---
+**Databases**
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![YugabyteDB](https://img.shields.io/badge/YugabyteDB-FF5733?style=for-the-badge&logoColor=white)
 
-        ## 📊 GitHub Stats
+**Cloud & DevOps**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-        <p align="center">
-          <img src="https://github-readme-stats.vercel.app/api?username=ShravanKumarD&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShravanKumarD&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-        </p>p>
+---
 
-        <p align="center">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShravanKumarD&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-        </p>p>
+## 💼 Professional Experience
 
-        ---
+### 🏦 KFin Technologies Limited — Hyderabad
+**Senior Software Engineer | KYC Registration Agency (KFIN KRA)**
+_December 2024 – Present_
 
-        ## 🤝 Connect With Me
+- Built and scaled the **KFIN KRA platform** on React + Node.js deployed on AWS, contributing to Q1 FY26 launch readiness and five client signings within weeks of go-live
+- Implemented end-to-end API and session security with **JWE encryption, HMAC signing**, OTP authentication, hardened cookies, centralized revocation, and audit logging
+- Integrated **DigiLocker, eAadhaar, CKYCR, and Digio** (eSign + document APIs) for digital KYC onboarding for regulated intermediaries
+- Automated regulated document workflows with cron-based schedulers — **SFTP exchanges, AI/ML-powered Govt ID extraction (ICR, OCR)**, PDF lock/unlock, and AWS S3 presigned-URL transfers
+- Introduced **Micro-Frontend architecture** with Webpack Module Federation for independent deployments and a shared design system
+- Built a mobile app for intermediary-driven digital KYC — Aadhaar QR scanning, onboarding, document submission, and status tracking
+- Led a **7-member engineering team** and mentored 6 full-stack interns to a 100% full-time conversion rate, with ≥85% code-review approval and ≥95% on-time sprint delivery
 
-        <p align="left">
-          <a href="https://github.com/ShravanKumarD" target="_blank">
-              <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-          </a>a>
-        </p>p>
+---
 
-        ---
+### 🏢 Samcint Solutions Pvt Ltd — Hyderabad
+**Software Developer | CreditMithra (NBFC Lending Platform)**
+_May 2024 – October 2024_
 
-        <p align="center">⭐️ From <a href="https://github.com/ShravanKumarD">ShravanKumarD</a>a></p>p>
+- Built a CRM web application on React + Node.js with lead-assignment workflows for managers and admins, deployed on AWS
+- Designed and implemented an **HRMS** covering attendance, pay slips, offers, salary-by-attendance, announcements, holidays, and calendar
+- Authored **Product Requirement Documents (PRDs)** for CRM features to improve scope clarity and stakeholder alignment
+- Delivered a responsive marketing website for CreditMithra backed by a scalable Node.js + AWS infrastructure
+
+---
+
+### 🏢 LoansRide Multichannel Pvt Ltd — Hyderabad
+**Software Developer**
+_February 2022 – January 2024_
+
+- Implemented the Node.js backend for a **B2B mobile application** mediating loan applications between applicants, NBFCs, and banks, with multiple third-party API integrations
+- Architected **RESTful APIs** for scalability and performance with coordinated frontend integration for real-time status and data flows
+- Delivered a **React Native mobile app** integrated with backend APIs; hosted backend services on AWS EC2
+- Recognized in a formal reference letter from the CEO for exemplary delivery and strong team collaboration
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShravanKumarD&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShravanKumarD&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🎓 Education
+
+**B.Tech, Computer Science & Engineering**
+Indur Institute of Engineering and Technology, Siddipet — _2017 – 2021_
+
+---
+
+⭐️ From [ShravanKumarD](https://github.com/ShravanKumarD)
